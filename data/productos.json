@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nombre": "Sommier King Size - Espuma Alta Densidad",
+        "categoria": "Sommier",
+        "precio": 850000,
+        "imagen": "assets/sommier-king.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Colchon 2 Plazas - Resortes Ensacados",
+        "categoria": "Colchon",
+        "precio": 420000,
+        "imagen": "assets/colchon-2-plazas.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Sommier 1 Plaza y Media - Anatomico",
+        "categoria": "Sommier",
+        "precio": 310000,
+        "imagen": "assets/sommier-1-plaza.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Almohada Viscoelastica Inteligente",
+        "categoria": "Accesorios",
+        "precio": 45000,
+        "imagen": "assets/almohada.jpg"
+    }
+]
